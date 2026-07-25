@@ -1,0 +1,119 @@
+/* font syle */
+body {
+  font-family: "Poppins", sans-serif;
+}
+
+/* navigation bar */
+.navbar {
+  background-color: #f7fbff;
+}
+
+.nav-underline .nav-link {
+    color: black;
+}
+
+.nav-link:hover {
+    color: #08306b;
+}
+
+
+/* my projects */
+
+#portfolio {
+  padding: 3rem 0;
+}
+
+#portfolio .container {
+
+  transition: background-color;
+  border: 2px solid gray;
+  border-radius: 12px;
+  padding: 3rem 1rem;
+}
+
+/* hover effect */
+.project-card {
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.project-card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 10px 20px rgba(0, 0, 0, 0.15);
+}
+
+/* project images */
+.card-img-top {
+  height: 200px;
+  object-fit: contain;
+  padding: 1rem;
+  background-color: white;
+}
+
+/* modal image size */
+.modal-img {
+  max-height: 350px;
+  width: 100%;
+  object-fit: cover;
+}
+
+/* make the header center */
+.modal-header {
+  justify-content: center;
+}
+
+
+/* button color */
+.btn-custom {
+    color:white;
+    background-color: #08306b;
+}
+
+.btn-custom:hover{
+    color:white;
+    background-color: #08306b;
+}
+
+.btn-custom2 {
+    color:black;
+    background-color: #ffffff;
+    border: 1px solid #3b547b;
+}
+
+.btn-custom2:hover {
+    color:black;
+    background-color: #ffffff;
+    border: 1px solid #3b547b;
+}
+
+
+/* contact me */
+#contact .container {
+  border: 2px solid gray;
+  border-radius: 12px;
+  padding: 3rem 1rem;
+}
+
+.success-message {
+  background-color: #d1e7dd;
+  color: #0f5132;
+  border: 1px solid #a3cfbb;
+  border-radius: 8px;
+  padding: 10px 16px;
+  font-size: 14px;
+  text-align: center;
+  opacity: 0;
+  transform: translateY(-8px);
+  transition: opacity 0.3s;
+}
+
+.success-message.show {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+/* about me */
+#about .container {
+  border: 2px solid gray;
+  border-radius: 12px;
+  padding: 3rem 1rem;
+}
